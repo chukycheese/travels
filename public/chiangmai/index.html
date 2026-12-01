@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>🌴 치앙마이 3박 4일 가이드 | 우리의 여행 노트</title>
+  <meta name="description" content="2027 삼일절 연휴 치앙마이 3박 4일 — 인천 출발 항공편 비교, 권역별 숙소, 요일·휴무 반영 동선 가이드">
+  <meta name="theme-color" content="#0b0d0f">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root {
+      --bg: #0b0d0f;
+      --card: rgba(24, 26, 30, 0.82);
+      --border: rgba(255, 255, 255, 0.1);
+      --gold: #f5b942;
+      --jade: #34d399;
+      --clay: #fb923c;
+      --sky: #38bdf8;
+      --red: #f87171;
+      --text: #f6f4ef;
+      --muted: #9aa3ad;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; word-break: keep-all; }
+    html, body { overflow-x: hidden; width: 100%; }
+    body {
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg) fixed;
+      background-image:
+        radial-gradient(circle at 8% 8%, rgba(245, 185, 66, .16) 0%, transparent 42%),
+        radial-gradient(circle at 92% 18%, rgba(251, 146, 60, .12) 0%, transparent 45%),
+        radial-gradient(circle at 50% 78%, rgba(52, 211, 153, .10) 0%, transparent 55%);
+      color: var(--text);
+      line-height: 1.62;
+      padding: calc(14px + env(safe-area-inset-top)) 16px calc(44px + env(safe-area-inset-bottom));
+      -webkit-text-size-adjust: 100%;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+
+    /* Back link */
+    .back {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: .8rem; font-weight: 600; color: var(--muted); text-decoration: none;
+      padding: 6px 12px; border-radius: 10px;
+      background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .07);
+      margin-bottom: 6px;
+    }
+    .back:hover { color: var(--gold); border-color: rgba(245, 185, 66, .35); }
+
+    /* Header */
+    header { text-align: center; padding: 14px 4px 10px; }
+    .badge {
+      display: inline-block; font-size: .76rem; font-weight: 700; letter-spacing: .04em;
+      padding: 5px 14px; border-radius: 9999px; margin-bottom: 12px;
+      background: rgba(245, 185, 66, .14); color: var(--gold); border: 1px solid rgba(245, 185, 66, .32);
+    }
+    h1 {
+      font-size: clamp(1.45rem, 4.4vw, 2.05rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.3; margin-bottom: 8px;
+      background: linear-gradient(135deg, #fff 18%, var(--gold) 62%, var(--clay) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .subtitle { font-size: .9rem; color: var(--muted); max-width: 580px; margin: 0 auto 14px; }
+    .base-pill {
+      display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap; justify-content: center;
+      font-size: .79rem; font-weight: 600; color: #f3e4c4; line-height: 1.4;
+      padding: 8px 15px; border-radius: 12px; margin-bottom: 16px;
+      background: linear-gradient(120deg, rgba(245, 185, 66, .16), rgba(251, 146, 60, .1));
+      border: 1px solid rgba(245, 185, 66, .42);
+    }
+    .base-pill b { color: var(--gold); font-weight: 800; }
+    .base-pill em { font-style: normal; font-size: .68rem; font-weight: 700; color: #0b0d0f; background: var(--gold); padding: 1px 7px; border-radius: 999px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px 6px; text-align: center; }
+    .stat b { display: block; font-size: .92rem; color: var(--gold); letter-spacing: -.01em; }
+    .stat span { font-size: .7rem; color: var(--muted); display: block; margin-top: 2px; line-height: 1.35; }
+
+    .toolbar { display: flex; justify-content: center; gap: 8px; margin: 4px 0 22px; }
+    .toolbar button {
+      background: var(--card); border: 1px solid var(--border); color: var(--muted);
+      padding: 6px 13px; border-radius: 10px; font-size: .77rem; font-weight: 600; cursor: pointer;
+      font-family: inherit;
+    }
+    .toolbar button:hover { color: #fff; border-color: rgba(245, 185, 66, .4); }
+
+    /* Section */
+    section { margin-bottom: 26px; scroll-margin-top: 12px; }
+    .sec-title { font-size: 1.12rem; font-weight: 800; color: #fff; margin-bottom: 5px; letter-spacing: -.015em; }
+    .sec-desc { font-size: .84rem; color: var(--muted); margin-bottom: 12px; }
+
+    /* Collapsible */
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 8px; overflow: hidden; }
+    details[open] { border-color: rgba(245, 185, 66, .32); }
+    summary {
+      list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px;
+      padding: 12px 14px; font-size: .92rem; font-weight: 700; color: #fff; user-select: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "▾"; margin-left: auto; color: var(--muted); font-size: .9rem; transition: transform .2s; }
+    details[open] summary::after { transform: rotate(180deg); }
+    summary .ico {
+      width: 30px; height: 30px; border-radius: 9px; display: inline-flex; align-items: center; justify-content: center;
+      font-size: 1rem; flex-shrink: 0; background: rgba(245, 185, 66, .15);
+    }
+    summary .meta { font-size: .74rem; color: var(--muted); font-weight: 600; margin-left: 2px; }
+    .body { padding: 4px 14px 14px; font-size: .84rem; color: #d3d8de; border-top: 1px solid rgba(255, 255, 255, .05); }
+    .body p { margin-top: 10px; }
+
+    /* Route chain */
+    .route {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 12px; margin-bottom: 10px;
+    }
+    .node {
+      background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); border-radius: 10px;
+      padding: 6px 10px; font-size: .79rem; font-weight: 700; color: #fff; text-align: center; line-height: 1.3;
+    }
+    .node small { display: block; font-weight: 600; font-size: .66rem; color: var(--muted); }
+    .leg { font-size: .68rem; font-weight: 700; text-align: center; line-height: 1.2; padding: 0 2px; color: var(--muted); }
+    .leg i { font-style: normal; display: block; font-size: .95rem; color: var(--gold); }
+
+    /* Tables */
+    .wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; font-size: .8rem; text-align: left; margin-top: 10px; }
+    th { color: var(--muted); font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; background: rgba(255, 255, 255, .03); }
+    td { padding: 8px 10px; border-bottom: 1px solid rgba(255, 255, 255, .05); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    tr.best td { background: rgba(245, 185, 66, .07); }
+    tr.best td:first-child { box-shadow: inset 3px 0 0 var(--gold); }
+    .tagrow { display: inline-block; font-size: .66rem; font-weight: 700; padding: 1px 6px; border-radius: 5px; margin-left: 5px; vertical-align: middle; }
+    .tag-best { background: rgba(245, 185, 66, .16); color: var(--gold); }
+    .tag-cheap { background: rgba(52, 211, 153, .15); color: var(--jade); }
+    .tag-chosen { background: var(--gold); color: #0b0d0f; margin-left: 2px; font-size: .64rem; }
+
+    .tip {
+      background: rgba(245, 185, 66, .07); border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0;
+      padding: 8px 12px; font-size: .8rem; margin-top: 12px; color: #d3d8de;
+    }
+    .tip b { color: var(--gold); }
+    .note { font-size: .72rem; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+
+    /* Hotel cards */
+    .area-head {
+      display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
+      margin: 16px 0 8px; font-size: .86rem; font-weight: 800; color: #fff;
+    }
+    .area-head span { font-size: .75rem; font-weight: 600; color: var(--muted); }
+    .area-head::before { content: ""; width: 4px; height: 14px; border-radius: 2px; background: var(--gold); display: inline-block; }
+    .area-head.jade::before { background: var(--jade); }
+    .why {
+      font-size: .8rem; color: #d3d8de; background: rgba(52, 211, 153, .07);
+      border-left: 3px solid var(--jade); border-radius: 0 8px 8px 0;
+      padding: 8px 12px; margin: 2px 0 12px;
+    }
+    .why b { color: var(--jade); }
+    details.alt { background: rgba(20, 22, 26, .6); }
+    details.alt summary { color: #c3cad3; font-weight: 600; }
+    details.alt summary .ico { background: rgba(255, 255, 255, .06); }
+    .hotels { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 9px; }
+    .hotel {
+      background: rgba(255, 255, 255, .035); border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 12px; padding: 12px 13px; font-size: .82rem;
+    }
+    .hotel h3 { font-size: .9rem; font-weight: 800; color: #fff; margin-bottom: 3px; }
+    .hotel .stars { font-size: .74rem; color: var(--muted); font-weight: 600; margin-bottom: 7px; }
+    .hotel .stars b { color: var(--gold); }
+    .hotel .price { font-size: .86rem; font-weight: 800; color: var(--gold); font-variant-numeric: tabular-nums; }
+    .hotel .price small { font-size: .7rem; color: var(--muted); font-weight: 600; margin-left: 3px; }
+    .hotel .amen { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 7px; }
+    .hotel .amen i {
+      font-style: normal; font-size: .68rem; padding: 2px 7px; border-radius: 6px;
+      background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .07); color: #c7d2de;
+    }
+    .hotel.pick { border-color: rgba(245, 185, 66, .4); background: rgba(245, 185, 66, .05); }
+
+    /* Itinerary */
+    .day { display: grid; grid-template-columns: 42px 1fr; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(255, 255, 255, .06); font-size: .82rem; }
+    .day:last-child { border-bottom: none; }
+    .day .n { font-weight: 800; color: var(--gold); font-size: .7rem; line-height: 1.3; }
+    .day .n em { font-style: normal; display: block; color: var(--muted); font-weight: 600; font-size: .66rem; }
+    .day .c b { color: #fff; display: block; font-size: .87rem; margin-bottom: 2px; }
+    .day .c p { color: #c9d0d8; margin: 3px 0 0; font-size: .8rem; }
+    .day .c p b { display: inline; font-size: inherit; color: var(--gold); }
+    .day .c p .jade { color: var(--jade); font-weight: 700; }
+    .legend { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
+    .legend span { font-size: .7rem; font-weight: 700; color: #c7d2de; padding: 3px 9px; border-radius: 7px; background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .08); }
+
+    /* Checklist grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+    .kp { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); border-radius: 12px; padding: 12px 13px; font-size: .81rem; }
+    .kp b { display: block; color: var(--gold); font-size: .85rem; margin-bottom: 3px; }
+    .kp span { color: var(--muted); }
+    .kp.jade b { color: var(--jade); }
+    .kp.red b { color: var(--red); }
+
+    footer {
+      text-align: center; padding: 24px 10px 0; font-size: .78rem; color: var(--muted);
+      border-top: 1px solid var(--border); margin-top: 30px;
+    }
+    footer .src { margin-top: 5px; font-size: .71rem; color: #6b7580; line-height: 1.6; }
+
+    @media (max-width: 560px) {
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      summary .meta { display: none; }
+      td, th { padding: 7px 8px; }
+      table { font-size: .76rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <a class="back" href="/">← 우리의 여행 노트</a>
+
+  <!-- Header -->
+  <header>
+    <div class="badge">🇹🇭 치앙마이 · 2027 삼일절 연휴 · 3박 4일</div>
+    <h1>치앙마이 3박 4일<br>항공 · 숙소 · 동선 가이드</h1>
+    <p class="subtitle">금요일 밤 출발해 월요일 밤에 돌아오는 짧고 진한 일정 — 올드타운 사원과 야시장, 님만해민 카페거리, 그리고 예술인 마을까지 요일·휴무에 맞춰 배치했습니다.</p>
+    <div class="base-pill"><em>숙소 거점 확정</em> 🏯 <b>올드타운</b> 기준 · 사원과 토·일 야시장 모두 도보, 나머지는 그랩</div>
+    <div class="stats">
+      <div class="stat"><b>02.26 ~ 03.01</b><span>3박 4일 · 2인</span></div>
+      <div class="stat"><b>17:25 → 21:20</b><span>가는 편 · 인천 → 치앙마이</span></div>
+      <div class="stat"><b>22:15 → 05:30<span style="display:inline;font-size:.62rem">+1</span></b><span>오는 편 · 03.02 화 인천 도착</span></div>
+      <div class="stat"><b>68.3만 원~</b><span>1인 왕복 · 직항 최저</span></div>
+    </div>
+    <div class="toolbar">
+      <button type="button" onclick="toggleAll(true)">모두 펼치기</button>
+      <button type="button" onclick="toggleAll(false)">모두 접기</button>
+    </div>
+  </header>
+
+  <!-- 1. 일정 요약 -->
+  <section>
+    <h2 class="sec-title">🗓️ 1. 일정 한눈에</h2>
+    <p class="sec-desc">삼일절(3/1, 월) 연휴에 맞춘 3박 4일. 3/2(화) 새벽 인천 도착이라 화요일은 휴가 없이 버티는 하루로 잡았습니다.</p>
+    <div class="route">
+      <div class="node">인천 ICN<small>02.26(금) 17:25</small></div>
+      <div class="leg"><i>✈</i>4시간 55분</div>
+      <div class="node">치앙마이 CNX<small>02.26(금) 21:20</small></div>
+      <div class="leg"><i>🏨</i>3박</div>
+      <div class="node">치앙마이 CNX<small>03.01(월) 22:15</small></div>
+      <div class="leg"><i>✈</i>야간 비행</div>
+      <div class="node">인천 ICN<small>03.02(화) 05:30</small></div>
+    </div>
+    <details open>
+      <summary><span class="ico">📌</span>이 일정의 핵심 5가지 <span class="meta">금요일 밤 출발 · 토요·일요 야시장 · 월요일 휴무 회피</span></summary>
+      <div class="body">
+        <table>
+          <tr><td>🌙 <b>금요일 퇴근 후 출발</b></td><td>17:25 인천 출발이면 금요일 반차 없이 퇴근 직후 공항. 21:20 도착 후 그랩 15~20분이면 22시 전후 체크인</td></tr>
+          <tr><td>🏯 <b>올드타운 한 곳 3박</b></td><td>사원과 토·일 야시장이 모두 도보권 — 저녁 야시장 다녀와서 걸어서 숙소. 체크인·아웃도 한 번뿐</td></tr>
+          <tr><td>🏮 <b>토요일 = 우아라이 야시장</b></td><td>올드타운 안 우아라이 로드 토요 야시장은 토요일 저녁에만 열립니다 — 첫날 저녁을 여기에 맞춤</td></tr>
+          <tr><td>🎨 <b>일요일 = 반캉왓</b></td><td>반캉왓 예술인 마을은 <b>월요일 휴무</b>. 월요일 마지막 날과 겹치지 않게 일요일 오전으로 배치</td></tr>
+          <tr><td>🚶 <b>일요일 저녁 = 타페 게이트</b></td><td>선데이 워킹 스트리트는 일요일 오후부터 밤까지. 반캉왓 → 님만해민 → 올드타운으로 되돌아오는 하루</td></tr>
+          <tr><td>🌫️ <b>도이수텝은 유동 배치</b></td><td>2월 말은 북부 연무 시즌 초입. 산 전망은 그날 공기 질을 보고 오전에 결정, 나쁘면 핑강변 카페로 대체</td></tr>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <!-- 2. 항공 -->
+  <section>
+    <h2 class="sec-title">✈️ 2. 항공편 비교 — 1인 왕복</h2>
+    <p class="sec-desc">2인 여행이니 아래 금액은 1인 기준이고, 두 명이면 두 배로 잡으면 됩니다. 조건은 2027.02.26(금) 출발 ~ 03.01(월) 귀국, Google 항공편 조회 기준입니다.</p>
+    <details open>
+      <summary><span class="ico">🛫</span>직항 5개 + 경유 최저가 <span class="meta">이스타 683,400원~ · 홍콩 경유 486,100원~</span></summary>
+      <div class="body">
+        <div class="wrap">
+          <table>
+            <thead>
+              <tr><th>항공사</th><th>구분</th><th>1인 왕복</th><th>메모</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><b>홍콩 익스프레스</b></td><td>1회 경유 (HKG)</td><td class="num">486,100원~</td><td>최저가지만 홍콩 환승 대기 포함, 총 이동 시간이 길어집니다</td></tr>
+              <tr class="best"><td><b>이스타항공</b><span class="tagrow tag-best">추천</span></td><td>직항</td><td class="num">683,400원~</td><td>금 17:25 → 21:20 / 월 22:15 → 05:30<span style="font-size:.66rem">+1</span> · 원하는 시간대와 정확히 맞음</td></tr>
+              <tr><td><b>Trinity Airways</b> (구 티웨이)</td><td>직항</td><td class="num">745,800원~</td><td>이스타 대비 1인 약 6만 원 높음</td></tr>
+              <tr><td><b>제주항공</b></td><td>직항</td><td class="num">951,100원~</td><td>1인 약 27만 원 높음</td></tr>
+              <tr><td><b>진에어</b></td><td>직항</td><td class="num">1,248,000원~</td><td>1인 약 56만 원 높음</td></tr>
+              <tr><td><b>대한항공</b></td><td>직항</td><td class="num">1,452,200원~</td><td>1인 약 77만 원 높음 · 마일리지·수하물 포함 여부 확인</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tip">
+          <b>결론 —</b> 직항 중에서는 이스타항공이 68.3만 원대로 가장 낮고, 시간대(금 17:25 / 월 22:15)도 일정과 정확히 맞습니다. 2인 왕복 약 137만 원. 경유 최저가(48.6만 원대)와는 1인 20만 원 차이인데, 3박 4일 짧은 일정에서는 환승으로 잃는 시간이 더 아깝습니다.
+        </div>
+        <p class="note">· 표시 요금은 2026-12-01 Google 항공편 조회 시점의 최저가로, 실제 예약 시점·좌석 등급·수하물 옵션에 따라 달라집니다. 예약 전 해당 항공사에서 운임 조건(위탁 수하물 포함 여부)을 다시 확인하세요.</p>
+        <p class="note">· 귀국편이 05:30 도착이라 3/2(화) 오전은 거의 못 잡니다. 출근일이면 오전 반차나 재택을 미리 정해두는 편이 편합니다.</p>
+      </div>
+    </details>
+  </section>
+
+  <!-- 3. 숙소 -->
+  <section>
+    <h2 class="sec-title">🏨 3. 숙소 — 올드타운 거점 (선택)</h2>
+    <p class="sec-desc">숙소 거점은 <b style="color:var(--gold)">올드타운</b>으로 정했습니다. 2/26~3/1 3박, 성인 2명 1박 기준 표시 요금이며, 아래 4곳이 올드타운 후보입니다. 님만해민은 참고 대안으로 맨 아래에 정리했습니다.</p>
+
+    <details open>
+      <summary><span class="ico">🏯</span>올드타운 추천 <span class="tagrow tag-chosen">선택한 숙소 거점</span> <span class="meta">1박 8.5만 ~ 13.2만</span></summary>
+      <div class="body">
+        <div class="why"><b>왜 올드타운인가 —</b> 토요 우아라이 · 일요 타패 게이트 야시장이 도보 5~10분, 왓 프라싱 · 왓 체디루앙도 도보권입니다. 3박 4일처럼 짧은 일정에서는 이동 시간을 아끼는 게 가장 큰 차이를 만듭니다. 저녁에 야시장 다녀와서 숙소까지 걸어오는 동선이 편한 것도 큽니다.</div>
+        <p>성벽 안 사각 구역. 아래 4곳 모두 사원·야시장 도보권이고, 숙소 안 수영장으로 오후 더위를 피할 수 있습니다.</p>
+        <div class="hotels">
+          <div class="hotel">
+            <h3>퍼 씽하랏 <span style="font-weight:600;color:var(--muted);font-size:.72rem">POR Singharat</span></h3>
+            <div class="stars">3성 · <b>4.7★</b></div>
+            <div class="price">1박 104,747원~ <small>3박 약 31.4만</small></div>
+            <div class="amen"><i>무료 취소</i><i>수영장</i><i>올드타운 북서쪽</i></div>
+          </div>
+          <div class="hotel">
+            <h3>어웨이 치앙마이 타패 리조트</h3>
+            <div class="stars">3성 · <b>4.6★</b></div>
+            <div class="price">1박 111,812원~ <small>3박 약 33.5만</small></div>
+            <div class="amen"><i>수영장</i><i>스파</i><i>타패 게이트 인접</i></div>
+          </div>
+          <div class="hotel pick">
+            <h3>KIRI Hotel Chiang Mai <span class="tagrow tag-best">균형</span></h3>
+            <div class="stars">4성 · <b>4.6★</b></div>
+            <div class="price">1박 131,935원~ <small>3박 약 39.6만</small></div>
+            <div class="amen"><i>무료 취소</i><i>수영장</i><i>4성급 시설</i></div>
+          </div>
+          <div class="hotel">
+            <h3>드 라나 호텔 <span class="tagrow tag-cheap">가성비</span></h3>
+            <div class="stars">4성 · <b>4.1★</b></div>
+            <div class="price">1박 85,006원~ <small>3박 약 25.5만</small></div>
+            <div class="amen"><i>수영장</i><i>핑강 동쪽</i><i>야시장 도보</i></div>
+          </div>
+        </div>
+        <p class="note">· 표시 요금은 2026-12-01 Google 호텔 조회 기준 1박 최저가이며, 세금·서비스 차지 포함 여부와 무료 취소 마감은 호텔·객실마다 다릅니다. 2월 말은 성수기 마지막 구간이라 조기 예약이 유리합니다.</p>
+      </div>
+    </details>
+
+    <details class="alt">
+      <summary><span class="ico">☕</span>참고 대안 · 님만해민 — 카페·편집숍·공항 15분 <span class="meta">1박 5.1만 ~ 11.8만</span></summary>
+      <div class="body">
+        <p>이번 여행 숙소는 올드타운으로 확정했습니다. 님만해민은 아래 경우의 대안으로만 남깁니다 — 카페·편집숍·쇼핑 위주로 움직이고 싶을 때, 또는 다음 방문 때.</p>
+        <div class="hotels">
+          <div class="hotel">
+            <h3>Art Mai? Gallery Hotel</h3>
+            <div class="stars">5성 · <b>4.7★</b></div>
+            <div class="price">1박 117,838원~ <small>3박 약 35.4만</small></div>
+            <div class="amen"><i>수영장</i><i>5성급</i><i>원님만 도보</i></div>
+          </div>
+          <div class="hotel">
+            <h3>벨라나라 호텔</h3>
+            <div class="stars">5성 · <b>4.5★</b></div>
+            <div class="price">1박 108,675원~ <small>3박 약 32.6만</small></div>
+            <div class="amen"><i>수영장</i><i>5성급</i><i>님만해민 중심</i></div>
+          </div>
+          <div class="hotel">
+            <h3>Cochet de Nimman <span class="tagrow tag-cheap">최저가</span></h3>
+            <div class="stars">4성 · <b>4.6★</b></div>
+            <div class="price">1박 50,591원~ <small>3박 약 15.2만</small></div>
+            <div class="amen"><i>4성급</i><i>부티크</i><i>예산 절감</i></div>
+          </div>
+        </div>
+        <div class="tip">
+          <b>대안으로 남겨둔 이유 —</b> 카페·편집숍·레스토랑이 밀집해 있고 공항에서 15분 내외라 마지막 날은 편합니다. 다만 사원·야시장은 차로 10~15분이라 3박 4일에는 왕복 이동이 아깝습니다. 올드타운 2박 + 님만해민 1박 조합도 가능하지만, 체크인·아웃이 한 번 더 생깁니다.
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 4. 동선 -->
+  <section>
+    <h2 class="sec-title">🗺️ 4. 3박 4일 추천 동선</h2>
+    <p class="sec-desc">요일과 휴무를 반영한 배치입니다. 숙소를 올드타운으로 잡았으니 사원·야시장은 도보, 나머지는 그랩으로 움직입니다. 오전 사원·마을, 오후 휴식·카페, 저녁 야시장 — 더위를 피하는 순서로 짰습니다.</p>
+    <details open>
+      <summary><span class="ico">📍</span>Day 1 ~ Day 4 상세 <span class="meta">올드타운 도보 · 반캉왓 일요일 · 야시장 토·일</span></summary>
+      <div class="body">
+        <p class="legend"><span>🚶 도보</span><span>🚗 그랩 10~20분</span><span>🏯 숙소 = 올드타운</span></p>
+
+        <div class="day">
+          <div class="n">DAY 1<em>2.26 금</em></div>
+          <div class="c">
+            <b>도착 &amp; 체크인 · 야식</b>
+            <p>21:20 치앙마이 공항(CNX) 도착 → 🚗 그랩 15~20분 <b>올드타운 숙소</b> → 22시 전후 체크인</p>
+            <p>→ 🚶 도보 5분권 야식(카오소이 · 꼬치구이 · 망고 스티키 라이스)</p>
+            <p>· 공항 환전은 환율이 나쁘니 소액만. 시내 슈퍼·ATM 이용이 낫습니다.</p>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="n">DAY 2<em>2.27 토</em></div>
+          <div class="c">
+            <b>올드타운 사원 → 카페 → 우아라이 야시장 (하루 종일 도보)</b>
+            <p>오전: 🚶 숙소에서 <b>왓 프라싱</b> 도보 10~15분 → <b>왓 체디루앙</b> 도보 10분</p>
+            <p>점심: 카오소이 · 꽈이띠아오 한 그릇 → 오후 카페 투어</p>
+            <p>오후: 🚶 숙소로 돌아와 수영장 또는 <span class="jade">타이 마사지</span> 1시간 — 더위 피하는 시간대</p>
+            <p>저녁: <b>우아라이 토요 야시장</b> (토요일만) · 🚶 도보 5~10분, 다녀와서도 걸어서 숙소</p>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="n">DAY 3<em>2.28 일</em></div>
+          <div class="c">
+            <b>반캉왓 → 님만해민 → 타패 게이트 선데이 마켓</b>
+            <p>오전: <b>반캉왓 예술인 마을</b> — 월요일 휴무라 일요일에 방문. 🚗 그랩 20분</p>
+            <p>낮: 🚗 님만해민 10~15분 — <b>원님만</b> 쇼핑몰 + 카페거리 브런치</p>
+            <p>오후: 🚗 <b>도이수텝</b> 30분(연무 적을 때만) 또는 핑강변 리버사이드 카페 — 당일 공기 질 보고 결정</p>
+            <p>저녁: 🚗 올드타운 숙소로 복귀 → 🚶 <b>타패 게이트 선데이 워킹 스트리트</b> (일요일 오후~밤, 도보 5~10분)</p>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="n">DAY 4<em>3.1 월</em></div>
+          <div class="c">
+            <b>브런치 · 기념품 · 마사지 → 22:15 출발</b>
+            <p>오전: 🚶 진저팜(도보 10~15분) 또는 리버사이드 카페 브런치 → 🚶 <b>와로롯 시장</b> 기념품(도보 10분) · 마야몰은 🚗 10분</p>
+            <p>오후: 마지막 타이 마사지 → 저녁 식사</p>
+            <p>19:50 숙소에서 짐 찾아 출발 → 🚗 그랩 15~20분 공항 → <b>22:15 출발</b></p>
+            <p>· 짐은 오전에 체크아웃 후 호텔 보관 요청하면 됩니다.</p>
+          </div>
+        </div>
+
+        <div class="tip">
+          <b>올드타운 거점 팁 —</b> 사원·야시장이 도보권이라 택시를 부르는 날이 Day 3 하루뿐입니다. 반캉왓 → 님만해민 → 올드타운 구간은 그랩 세 번이면 끝나고, 저녁 야시장이 숙소 앞이라 막차 걱정이 없습니다. 사원 입장은 어깨·무릎을 가리는 복장이 필요하니 얇은 긴팔 하나 챙기면 사원·야시장 둘 다 편합니다.
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 5. 날씨 -->
+  <section>
+    <h2 class="sec-title">🌤️ 5. 2월 말 날씨 &amp; 주의사항</h2>
+    <p class="sec-desc">건기 막바지, 낮은 덥고 밤은 선선합니다. 다만 북부 연무 시즌이 겹칩니다.</p>
+    <div class="grid">
+      <div class="kp"><b>☀️ 낮 30~35°C</b><span>맑고 건조. 자외선 강하니 모자·선크림 필수. 사원·야시장은 그늘·저녁 위주로</span></div>
+      <div class="kp jade"><b>🌙 밤 17°C 전후</b><span>일교차 10°C 이상. 얇은 긴팔·가디건 한 장이면 충분</span></div>
+      <div class="kp red"><b>🌫️ 연무 · PM2.5 주의</b><span>2월 중순~4월은 북부 버닝 시즌. 도이수텝 등 산 전망 일정은 <b>당일 공기 질 확인 후</b> 유동 배치</span></div>
+      <div class="kp"><b>💧 강수</b><span>2월은 건기 — 우기 대비 우산보다는 얇은 겉옷·마스크가 실용적</span></div>
+    </div>
+    <div class="tip" style="margin-top:12px">
+      <b>대체 플랜 —</b> 공기 질이 나쁜 날은 도이수텝 대신 핑강변 리버사이드 카페, 마사지, 실내 쇼핑몰(원님만·마야몰)로 돌리면 일정이 무너지지 않습니다. KF94 마스크 몇 장은 챙겨두세요.
+    </div>
+  </section>
+
+  <!-- 6. 체크리스트 -->
+  <section>
+    <h2 class="sec-title">🎒 6. 예약 &amp; 준비 체크리스트</h2>
+    <div class="grid">
+      <div class="kp"><b>1️⃣ 항공 먼저</b><span>이스타 직항 68.3만 원대는 좌석이 빨리 빠집니다. 2인 왕복 약 137만 원 예산</span></div>
+      <div class="kp"><b>2️⃣ 숙소 — 올드타운 3박</b><span>한 곳에 3박이면 체크인·아웃이 한 번. 무료 취소 마감일 꼭 확인</span></div>
+      <div class="kp"><b>3️⃣ 공항 이동</b><span>그랩 앱 미리 설치·카드 등록. 공항↔시내 15~20분, 요금은 목적지에 따라 다름</span></div>
+      <div class="kp"><b>4️⃣ 결제·통신</b><span>트래블카드 소액 환전 + eSIM(3~4일권). 야시장은 현금이 편합니다</span></div>
+      <div class="kp"><b>5️⃣ 복장</b><span>어깨·무릎 가리는 얇은 긴팔, 편한 샌들, 모자</span></div>
+      <div class="kp"><b>6️⃣ 귀국 후</b><span>3/2(화) 05:30 인천 도착 — 오전 일정은 비워두기</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>우리의 2027 삼일절 치앙마이 3박 4일 🌴</p>
+    <div class="src">
+      치앙마이 · 2027.02.26 ~ 03.01 (3박 4일) · 2인 기준<br>
+      항공·숙소 정보는 2026-12-01 Google 항공편 · Google 호텔 조회 기준이며, 요금은 예약 시점에 따라 변동됩니다.
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  function toggleAll(open) {
+    document.querySelectorAll('details').forEach(function (d) { d.open = open; });
+  }
+</script>
+</body>
+</html>
