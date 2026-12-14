@@ -1,0 +1,723 @@
+{
+  "source": "인스타그램 DM 스레드, 2026-11-27 ~ 2026-12-14",
+  "newest_message_id": "mid.$cAAAIX2lFgdqopdBc_WidIsTzSVIv",
+  "total_entries": 67,
+  "counts": {
+    "linked": 40,
+    "ignored": 25,
+    "new": 2
+  },
+  "statuses": {
+    "new": "인박스에 있음. 아직 장소에 연결되지 않았고 무시 처리도 되지 않음.",
+    "linked": "places.json의 장소에 연결됨.",
+    "ignored": "여행이 아니거나 식별할 수 있는 장소가 없음 — 인박스에 보관하고, 공개하지 않음."
+  },
+  "entries": [
+    {
+      "id": "mid.$cAAAIX2lFgdqopdBc_WidIsTzSVIv",
+      "url": "https://www.instagram.com/reel/Dg6Pf2eyGOd/",
+      "date_sent": "2026-12-14",
+      "author_username": "subak_haru",
+      "topic": "군산 맛집 여행 — 피자·곱창·치킨·중식",
+      "collection_label": null,
+      "place_slug": "gunsan",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqopcEmT2idHvcb9sQn",
+      "url": "https://www.instagram.com/reel/DZ5SmfDsd5Y/",
+      "date_sent": "2026-12-14",
+      "author_username": "2_lauren_",
+      "topic": "영국 여행지 5곳 — 코츠월즈·요크·바스·브라이튼 등",
+      "collection_label": null,
+      "place_slug": "uk",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqopZfjHWidFKZx0-Kc",
+      "url": "https://www.instagram.com/reel/Dgr8DT8uDNq/",
+      "date_sent": "2026-12-14",
+      "author_username": "dandani.zip",
+      "topic": "일본 여행 발바닥 쿠션 추천템 — 드럭스토어 구매 팁",
+      "collection_label": null,
+      "place_slug": "japan",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqopZO0JWidE5qYAktG",
+      "url": "https://www.instagram.com/reel/Dg4Sp-rTkgM/",
+      "date_sent": "2026-12-14",
+      "author_username": "iamsleyle",
+      "topic": "나고야 예쁜 공간 3곳 — 노리타케의 숲·철도광장·크리스마스마켓",
+      "collection_label": null,
+      "place_slug": "nagoya",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoo1dSJGichIJFqQLf",
+      "url": "https://www.instagram.com/p/DgNHrmPGteM/",
+      "date_sent": "2026-12-14",
+      "author_username": "art.loupe",
+      "topic": "디즈니 공주 시대별 명화·유물 모음",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 명화 해설이라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoo1bhL2ichGX-uQH0",
+      "url": "https://www.instagram.com/reel/Dg3-egigA6A/",
+      "date_sent": "2026-12-14",
+      "author_username": "tomeal__",
+      "topic": "집에서 만드는 태국식 생새우 요리 레시피",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 집밥 레시피라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoo1a1cmichFsOP1Nj",
+      "url": "https://www.instagram.com/reel/Dg4alpbz8u3/",
+      "date_sent": "2026-12-14",
+      "author_username": "chocho_papaaaaa",
+      "topic": "연말 보드게임 할인전 구매 후기",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 보드게임 할인이라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoo1PTfmicg6JcQFAn",
+      "url": "https://www.instagram.com/reel/Dg59PeOpXz0/",
+      "date_sent": "2026-12-14",
+      "author_username": "happy_hyeoneeukee",
+      "topic": "옐로나이프 공항 도착 시간 팁 — 국내선 2시간 전",
+      "collection_label": null,
+      "place_slug": "yellowknife",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqonzIFumibey7n92HA",
+      "url": "https://www.instagram.com/reel/Dg2VXwKTOwf/",
+      "date_sent": "2026-12-13",
+      "author_username": "dango.chew",
+      "topic": "고양이에게 별걸 다 주는 영상",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 고양이 영상이라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqonFDRqGiawuICi0gU",
+      "url": "https://www.instagram.com/reel/Dg1rXqLJzR-/",
+      "date_sent": "2026-12-13",
+      "author_username": "rox_juu",
+      "topic": "경주 내돈내산 재방문 맛집 모음",
+      "collection_label": null,
+      "place_slug": "gyeongju",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqom_KbTWiaq1SC1IYJ",
+      "url": "https://www.instagram.com/reel/Dg1u1wotNXT/",
+      "date_sent": "2026-12-12",
+      "author_username": "kim_seoul_638",
+      "topic": "집에서 만드는 오징어젓갈 무채 레시피",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 집밥 레시피라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqom_Adt2iaqrTpV9o9",
+      "url": "https://www.instagram.com/reel/Dg1U3RICXOc/",
+      "date_sent": "2026-12-12",
+      "author_username": "hiigarden",
+      "topic": "신혼집 음처기 자리 배치 — 습기 문제 해결",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 집꾸미기라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqomlLiz2iaQ2ZUGB-B",
+      "url": "https://www.instagram.com/p/DgygFnsk2Fn/",
+      "date_sent": "2026-12-12",
+      "author_username": "k_love_date",
+      "topic": "연애 글 모음 — 손을 못 잡았다는 이야기",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 연애 글이라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqomlCVRWiaQtLBebMn",
+      "url": "https://www.instagram.com/reel/Dg0WuQzT-G1/",
+      "date_sent": "2026-12-12",
+      "author_username": "whitebalsamicvinegar",
+      "topic": "매운 꽃게무침 집에서 만드는 레시피",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 집에서 만든 레시피로, 태그된 위치가 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqomMo-M2iZ4Tz84_OZ",
+      "url": "https://www.instagram.com/reel/DgzWbZpxuQQ/",
+      "date_sent": "2026-12-12",
+      "author_username": "lala____vely",
+      "topic": "앨범 사진 고르기 유머",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqomJ1or2iZ1gfCYLXd",
+      "url": "https://www.instagram.com/reel/DgzW3sXt2Qu/",
+      "date_sent": "2026-12-12",
+      "author_username": "dongguri_p",
+      "topic": "겨울 캠핑 방한용품·안전 팁",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "new",
+      "note": "장소가 특정되지 않음. 겨울 캠핑 일반 팁."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoluVRSWiZaAHxFn9R",
+      "url": "https://www.instagram.com/reel/DfyoK1_pO97/",
+      "date_sent": "2026-12-12",
+      "author_username": "pediheal_",
+      "topic": "내성발톱 관리 영상",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 발 관리 광고, 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqolte6oWiZZJw-OiV_",
+      "url": "https://www.instagram.com/reel/DeBa5QiSDQx/",
+      "date_sent": "2026-12-11",
+      "author_username": "oops_0617",
+      "topic": "마카오 망고모찌 맛집 정보",
+      "collection_label": "마카오",
+      "place_slug": "macau",
+      "status": "linked",
+      "note": "컬렉션 이름과 게시물 해시태그 모두 마카오."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoltSi02iZY9ZsIB0K",
+      "url": "https://www.instagram.com/reel/DgzrcwMv65H/",
+      "date_sent": "2026-12-11",
+      "author_username": "freshfoot115",
+      "topic": "문제성 발톱·셀프 관리 상담 광고",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 발 관리 광고, 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoltAT2WiZYrKAwHfB",
+      "url": "https://www.instagram.com/reel/DgMOV9wz2pR/",
+      "date_sent": "2026-12-11",
+      "author_username": "damhee_family",
+      "topic": "마카오 마트에서 잘 산 아이템 공유",
+      "collection_label": "마카오",
+      "place_slug": "macau",
+      "status": "linked",
+      "note": "컬렉션 이름과 게시물 내용 모두 마카오 마트 쇼핑."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqolkrNWWiZQWDZ3j6L",
+      "url": "https://www.instagram.com/reel/DgyrhUCxTT9/",
+      "date_sent": "2026-12-11",
+      "author_username": "kidshadoe",
+      "topic": "게임 'It Takes 2' 후속작 소식",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 게임 소식이라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoleGWe2iZJxMiFrcK",
+      "url": "https://www.instagram.com/p/DgwuAMwEQBM/",
+      "date_sent": "2026-12-11",
+      "author_username": "4nyang_",
+      "topic": "겨울에 가기 좋은 서울·경기 카페 8곳 모음",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "new",
+      "note": "서울과 경기 지역 카페 8곳을 함께 소개해 단일 장소로 연결할 수 없음. 태그된 위치는 한국 전체."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqolajmqmiZGOcfC758",
+      "url": "https://www.instagram.com/p/BST4aN9h2xu/",
+      "date_sent": "2026-12-11",
+      "author_username": "i.know.casino",
+      "topic": "마카오에서 꼭 먹어봐야 할 음식 모음",
+      "collection_label": "마카오",
+      "place_slug": "macau",
+      "status": "linked",
+      "note": "컬렉션 이름과 게시물 해시태그 모두 마카오."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqokZrPq2iYFWFtElgw",
+      "url": "https://www.instagram.com/reel/DgxDPEfBhJd/",
+      "date_sent": "2026-12-10",
+      "author_username": "jirinhome",
+      "topic": "호텔 랑가 오로라 모닝콜, 아이슬란드 스파 호텔 4곳 추천",
+      "collection_label": null,
+      "place_slug": "iceland",
+      "status": "linked",
+      "note": "태그된 위치는 호텔 랑가, 아이슬란드."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqojxHG2GiXcx9IHun8",
+      "url": "https://www.instagram.com/reel/DfRXlzqMVGp/",
+      "date_sent": "2026-12-10",
+      "author_username": "baan3547",
+      "topic": "군대 콜사인 관련 유머 영상",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 태그된 위치가 없고 콜사인 유머라 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqojKSNz2iW19EH9hIC",
+      "url": "https://www.instagram.com/reel/DguN_n_S-lm/",
+      "date_sent": "2026-12-10",
+      "author_username": "sol_bloom_i",
+      "topic": "치앙마이 가성비 맛집 — TOP 3",
+      "collection_label": "치앙마이",
+      "place_slug": "chiang-mai",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqojJvknWiW1aa6VRVN",
+      "url": "https://www.instagram.com/reel/Dgs-9gcR1M2/",
+      "date_sent": "2026-12-10",
+      "author_username": "ericasunahkim",
+      "topic": "아코루냐 식당에서 꼭 먹어봐야 할 스페인 타파스 4가지",
+      "collection_label": null,
+      "place_slug": "a-coruna",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoh3RuxmiVi8ldcJ2w",
+      "url": "https://www.instagram.com/reel/DgqgdooBkwy/",
+      "date_sent": "2026-12-09",
+      "author_username": "happy_hyeoneeukee",
+      "topic": "옐로나이프 오로라 여행 숙소 — 샤토 노바",
+      "collection_label": null,
+      "place_slug": "yellowknife",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoh3Ks_2iVi1iwL9M8",
+      "url": "https://www.instagram.com/reel/Dgrr_BEBagY/",
+      "date_sent": "2026-12-09",
+      "author_username": "starcook.kr",
+      "topic": "간편 양념 새우 레시피",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 집에서 만든 레시피로, 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoi-IUI2iWpzKbvZLw",
+      "url": "https://www.instagram.com/reel/DguYELPOZed/",
+      "date_sent": "2026-12-09",
+      "author_username": "whereis.bi",
+      "topic": "뮌헨 님펜부르크 궁전 — 방문 팁",
+      "collection_label": null,
+      "place_slug": "munich",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoiYcO6WiWEHEzwHjw",
+      "url": "https://www.instagram.com/reel/DgrvVdZzWOD/",
+      "date_sent": "2026-12-09",
+      "author_username": "hee.yoil",
+      "topic": "치앙마이 마사지숍 후기, 예약 팁 포함",
+      "collection_label": "치앙마이",
+      "place_slug": "chiang-mai",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqohox892iVUcy_H4OZ",
+      "url": "https://www.instagram.com/reel/Dgpc6ftzuos/",
+      "date_sent": "2026-12-08",
+      "author_username": "istp_bubu",
+      "topic": "연애 리스트 — ISTP 남자가 좋아할 때의 신호",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoggwre2iUMbhhdi1B",
+      "url": "https://www.instagram.com/reel/Dgo95pPosm2/",
+      "date_sent": "2026-12-07",
+      "author_username": "gaekonchoiza",
+      "topic": "다이나믹 듀오 콘서트 클립",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 음악으로, 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoeaVHDmiSF_63DU76",
+      "url": "https://www.instagram.com/reel/DgkpEsbhDQK/",
+      "date_sent": "2026-12-06",
+      "author_username": "ddoeatddo",
+      "topic": "수원 간장게장 무한리필 맛집",
+      "collection_label": null,
+      "place_slug": "suwon",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqofQvdeWiS8aTGtpLN",
+      "url": "https://www.instagram.com/reel/DgmlquhzBux/",
+      "date_sent": "2026-12-06",
+      "author_username": "4rangvlog",
+      "topic": "비빔밥 비교",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 음식으로, 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqodjWqWWiRPBgUUaHn",
+      "url": "https://www.instagram.com/reel/DgiNzf2y7OH/",
+      "date_sent": "2026-12-05",
+      "author_username": "somaengjelly",
+      "topic": "마카오 12월 초 옷차림",
+      "collection_label": "홍콩",
+      "place_slug": "macau",
+      "status": "linked",
+      "note": "같은 릴을 몇 초 간격으로 두 번 공유함. 홍콩 컬렉션에 저장됐지만, 게시물 자체는 마카오로 태그됨."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqodjW2a2iRPBtBU8td",
+      "url": "https://www.instagram.com/reel/DgiNzf2y7OH/",
+      "date_sent": "2026-12-05",
+      "author_username": "somaengjelly",
+      "topic": "마카오 12월 초 옷차림",
+      "collection_label": "홍콩",
+      "place_slug": "macau",
+      "status": "linked",
+      "note": "홍콩 컬렉션에 저장됐지만, 게시물 자체는 마카오로 태그됨."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqodV4q_miRBjhBUxmM",
+      "url": "https://www.instagram.com/reel/DetRw0TB4eQ/",
+      "date_sent": "2026-12-05",
+      "author_username": "suzuya_kr",
+      "topic": "일본 편의점 오뎅, 체인별 추천",
+      "collection_label": null,
+      "place_slug": "japan",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqocJRvkWiP08l-VfTx",
+      "url": "https://www.instagram.com/reel/DgewgojhWLk/",
+      "date_sent": "2026-12-04",
+      "author_username": "seoreun_eoreun",
+      "topic": "직장 이야기 — 연봉과 팀장이 되는 법",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob7DMeWiPmuCoxY5L",
+      "url": "https://www.instagram.com/reel/Dge6xELx5qz/",
+      "date_sent": "2026-12-04",
+      "author_username": "heoguri_00",
+      "topic": "웹툰 이야기 — 가족 이야기",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob8GxN2iPnxoJ10HI",
+      "url": "https://www.instagram.com/reel/DdMjcvztlu2/",
+      "date_sent": "2026-12-04",
+      "author_username": "eldo_0105",
+      "topic": "JW 메리어트 동대문 애프터눈 티 세트",
+      "collection_label": null,
+      "place_slug": "seoul",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqobbQQH2iPG7F9Jhhq",
+      "url": "https://www.instagram.com/reel/Dgenj0cR2In/",
+      "date_sent": "2026-12-04",
+      "author_username": "zeki_leee",
+      "topic": "담요로 비행기에서 푹 자는 법",
+      "collection_label": "마카오",
+      "place_slug": "macau",
+      "status": "linked",
+      "note": "장소는 컬렉션 이름에서만 가져옴. 릴 자체는 일반적인 비행 팁임."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob-z54WiPqewmqFqC",
+      "url": "https://www.instagram.com/reel/DbAotI3TMUy/",
+      "date_sent": "2026-12-04",
+      "author_username": "chaeng_43",
+      "topic": "홍콩 제니 베이커리 쿠키 — 가품 피하는 법",
+      "collection_label": null,
+      "place_slug": "hong-kong",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob7oRlmiPnTIhtZ8l",
+      "url": "https://www.instagram.com/reel/De_zD1rSOgE/",
+      "date_sent": "2026-12-04",
+      "author_username": "mumi.oooing",
+      "topic": "그랜드 하얏트 서울 애프터눈 티",
+      "collection_label": null,
+      "place_slug": "seoul",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob_BotGiPqsfEQblP",
+      "url": "https://www.instagram.com/reel/De-bn9TTNxC/",
+      "date_sent": "2026-12-04",
+      "author_username": "soodori_travel",
+      "topic": "중국 여행 eSIM, VPN 없이 사용 가능",
+      "collection_label": "치앙마이",
+      "place_slug": "china",
+      "status": "linked",
+      "note": "치앙마이 컬렉션에 저장됐지만, 게시물은 중국 여행에 대한 것임."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob67uHmiPmmkgv7fZ",
+      "url": "https://www.instagram.com/reel/DgbvqRkP4Vv/",
+      "date_sent": "2026-12-04",
+      "author_username": "llazdaddy",
+      "topic": "치앙마이 에클레어 가게 — 슈스버리",
+      "collection_label": "치앙마이",
+      "place_slug": "chiang-mai",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqob-iXVWiPqNN6OLel",
+      "url": "https://www.instagram.com/reel/Dge2_B_K4jz/",
+      "date_sent": "2026-12-04",
+      "author_username": "chaessine_",
+      "topic": "서울 저렴한 웨딩 액자 교체",
+      "collection_label": null,
+      "place_slug": "seoul",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoasNX7miOX4NopCV9",
+      "url": "https://www.instagram.com/reel/DgcIQO_vDjM/",
+      "date_sent": "2026-12-03",
+      "author_username": "yanggaeng_home",
+      "topic": "집 리모델링 — 전기 용량 계산법",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqobOy55WiO6du1_uF_",
+      "url": "https://www.instagram.com/reel/DgdXHershu8/",
+      "date_sent": "2026-12-03",
+      "author_username": "bilolce",
+      "topic": "마카키뉴 애니메이션 클립",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "태그된 위치가 장소가 아님. 자막은 애니메이션에 대한 것으로, 여행지가 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoZW7a62iNCmFoGmOT",
+      "url": "https://www.instagram.com/reel/Dga93EnTUZf/",
+      "date_sent": "2026-12-02",
+      "author_username": "bongtour103",
+      "topic": "치앙마이 요일별 야시장",
+      "collection_label": "치앙마이",
+      "place_slug": "chiang-mai",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoXU8gSWiLAnWKuFXn",
+      "url": "https://www.instagram.com/reel/DgVp6e4z959/",
+      "date_sent": "2026-11-30",
+      "author_username": "toori_ne",
+      "topic": "도시락용 원팬 조림 요리 레시피",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 요리라서 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoXb_jpWiLHqaXVHxK",
+      "url": "https://www.instagram.com/p/DgSTfqZBVdK/",
+      "date_sent": "2026-11-30",
+      "author_username": "choicemag_",
+      "topic": "밈 — 졸린 사람들과 강아지",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoVFtWmGiIxYM8J_Cv",
+      "url": "https://www.instagram.com/reel/DgOtvtNh79w/",
+      "date_sent": "2026-11-29",
+      "author_username": "bbobbu_daily",
+      "topic": "신혼여행 후 집에서 만든 포르투갈 해산물 밥",
+      "collection_label": null,
+      "place_slug": "portugal",
+      "status": "linked",
+      "note": "장소는 자막에서만 가져옴. 릴은 포르투갈을 추억하며 집에서 만든 레시피임."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoVzlntWiJfQd6xa2v",
+      "url": "https://www.instagram.com/reel/DdasBwrMala/",
+      "date_sent": "2026-11-29",
+      "author_username": "sangsongbubu",
+      "topic": "용인 수지 피자떡 가게",
+      "collection_label": null,
+      "place_slug": "yongin",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoV_smKWiJrXdETmuB",
+      "url": "https://www.instagram.com/reel/DgUZC6qR4S4/",
+      "date_sent": "2026-11-29",
+      "author_username": "222rin_ha",
+      "topic": "목포 2박 먹방 여행, 1분 요약",
+      "collection_label": null,
+      "place_slug": "mokpo",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoV93-D2iJpi0aVbr3",
+      "url": "https://www.instagram.com/reel/DgUM7DKzke8/",
+      "date_sent": "2026-11-29",
+      "author_username": "yoons_motion",
+      "topic": "공주 당일치기 — 맛집과 빵집",
+      "collection_label": null,
+      "place_slug": "gongju",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoWEbnmmiJwGeQ-mGV",
+      "url": "https://www.instagram.com/reel/DgOspuKlM-g/",
+      "date_sent": "2026-11-29",
+      "author_username": "kikibabie420",
+      "topic": "코미디 스케치 — 주방 협상",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvCY6miIatMu50d1",
+      "url": "https://www.instagram.com/reel/DgRNK8Ix4pK/",
+      "date_sent": "2026-11-28",
+      "author_username": "jinkwak2nae",
+      "topic": "용인 치킨 맛집",
+      "collection_label": null,
+      "place_slug": "yongin",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvpsjWiIbUjt2ybR",
+      "url": "https://www.instagram.com/reel/DgGupYYRG8G/",
+      "date_sent": "2026-11-28",
+      "author_username": "jinkwak2nae",
+      "topic": "용인 회전초밥 맛집",
+      "collection_label": null,
+      "place_slug": "yongin",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvzElmiIbd7ocAQR",
+      "url": "https://www.instagram.com/reel/DeEvnNFSDsT/",
+      "date_sent": "2026-11-28",
+      "author_username": "binnastagram",
+      "topic": "포항 치킨 맛집 — 백록담",
+      "collection_label": null,
+      "place_slug": "pohang",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvdny2iIbIeya72q",
+      "url": "https://www.instagram.com/reel/DgPniusM7xP/",
+      "date_sent": "2026-11-28",
+      "author_username": "yoonneu",
+      "topic": "목포 1박, 1일차 루트",
+      "collection_label": null,
+      "place_slug": "mokpo",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvxYi2iIbcPmVFeZ",
+      "url": "https://www.instagram.com/reel/DfJNhZcBWMJ/",
+      "date_sent": "2026-11-28",
+      "author_username": "chae.nni__",
+      "topic": "경주 현지 맛집 추천",
+      "collection_label": null,
+      "place_slug": "gyeongju",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvkBy2iIbO440kw7",
+      "url": "https://www.instagram.com/reel/DgPKWIAoVem/",
+      "date_sent": "2026-11-28",
+      "author_username": "tanizz._.zz",
+      "topic": "경주 당일치기 맛집",
+      "collection_label": null,
+      "place_slug": "gyeongju",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoUvLBPmiIa13fj5dA",
+      "url": "https://www.instagram.com/reel/DgRM8P7zMWX/",
+      "date_sent": "2026-11-28",
+      "author_username": "kyum_food_travel",
+      "topic": "치앙마이 하루 먹방·카페 코스, 지출 내역 포함",
+      "collection_label": "치앙마이",
+      "place_slug": "chiang-mai",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoTnlbbmiHTQSIb1g_",
+      "url": "https://www.instagram.com/p/DgIMeqmgVID/",
+      "date_sent": "2026-11-27",
+      "author_username": "humor_lala",
+      "topic": "밈 — 명품 머리핀 농담",
+      "collection_label": null,
+      "place_slug": null,
+      "status": "ignored",
+      "note": "장소 없음. 여행이 아님."
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoTimsTWiHORi8AjaX",
+      "url": "https://www.instagram.com/reel/DgOiaH9R5ZO/",
+      "date_sent": "2026-11-27",
+      "author_username": "binu_home",
+      "topic": "강원 글램핑 숙소 — 눅, 홍천",
+      "collection_label": null,
+      "place_slug": "hongcheon",
+      "status": "linked"
+    },
+    {
+      "id": "mid.$cAAAIX2lFgdqoTh-R5GiHNpIiHrhr",
+      "url": "https://www.instagram.com/reel/DgNUQ7gTjeN/",
+      "date_sent": "2026-11-27",
+      "author_username": "travelgalriri",
+      "topic": "사리셀카 저렴한 오로라 캐빈, 1박 약 12만 원",
+      "collection_label": null,
+      "place_slug": "saariselka",
+      "status": "linked"
+    }
+  ]
+}
