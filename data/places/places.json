@@ -1,0 +1,337 @@
+{
+  "source": "inbox.json에서 파생 — 장소별 하나의 항목, place_slug로 연결됨.",
+  "total_places": 22,
+  "counts_by_region": {
+    "아시아": 15,
+    "유럽": 6,
+    "북아메리카": 1
+  },
+  "places": [
+    {
+      "slug": "chiang-mai",
+      "name": "치앙마이",
+      "country": "태국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqojKSNz2iW19EH9hIC",
+        "mid.$cAAAIX2lFgdqoiYcO6WiWEHEzwHjw",
+        "mid.$cAAAIX2lFgdqob67uHmiPmmkgv7fZ",
+        "mid.$cAAAIX2lFgdqoZW7a62iNCmFoGmOT",
+        "mid.$cAAAIX2lFgdqoUvLBPmiIa13fj5dA"
+      ],
+      "share_count": 5,
+      "unique_url_count": 5,
+      "related_trip": "/chiangmai/",
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "macau",
+      "name": "마카오",
+      "country": "중국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqodjWqWWiRPBgUUaHn",
+        "mid.$cAAAIX2lFgdqodjW2a2iRPBtBU8td",
+        "mid.$cAAAIX2lFgdqobbQQH2iPG7F9Jhhq",
+        "mid.$cAAAIX2lFgdqolajmqmiZGOcfC758",
+        "mid.$cAAAIX2lFgdqoltAT2WiZYrKAwHfB",
+        "mid.$cAAAIX2lFgdqolte6oWiZZJw-OiV_"
+      ],
+      "share_count": 6,
+      "unique_url_count": 5,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "seoul",
+      "name": "서울",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqob8GxN2iPnxoJ10HI",
+        "mid.$cAAAIX2lFgdqob7oRlmiPnTIhtZ8l",
+        "mid.$cAAAIX2lFgdqob-iXVWiPqNN6OLel"
+      ],
+      "share_count": 3,
+      "unique_url_count": 3,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "yongin",
+      "name": "용인",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoVzlntWiJfQd6xa2v",
+        "mid.$cAAAIX2lFgdqoUvCY6miIatMu50d1",
+        "mid.$cAAAIX2lFgdqoUvpsjWiIbUjt2ybR"
+      ],
+      "share_count": 3,
+      "unique_url_count": 3,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "gyeongju",
+      "name": "경주",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoUvxYi2iIbcPmVFeZ",
+        "mid.$cAAAIX2lFgdqoUvkBy2iIbO440kw7",
+        "mid.$cAAAIX2lFgdqonFDRqGiawuICi0gU"
+      ],
+      "share_count": 3,
+      "unique_url_count": 3,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "mokpo",
+      "name": "목포",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoV_smKWiJrXdETmuB",
+        "mid.$cAAAIX2lFgdqoUvdny2iIbIeya72q"
+      ],
+      "share_count": 2,
+      "unique_url_count": 2,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "china",
+      "name": "중국",
+      "country": "중국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqob_BotGiPqsfEQblP"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "gongju",
+      "name": "공주",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoV93-D2iJpi0aVbr3"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "hong-kong",
+      "name": "홍콩",
+      "country": "중국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqob-z54WiPqewmqFqC"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "hongcheon",
+      "name": "홍천, 강원",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoTimsTWiHORi8AjaX"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "japan",
+      "name": "일본",
+      "country": "일본",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqodV4q_miRBjhBUxmM",
+        "mid.$cAAAIX2lFgdqopZfjHWidFKZx0-Kc"
+      ],
+      "share_count": 2,
+      "unique_url_count": 2,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "pohang",
+      "name": "포항",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoUvzElmiIbd7ocAQR"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "suwon",
+      "name": "수원",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoeaVHDmiSF_63DU76"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "a-coruna",
+      "name": "아코루냐",
+      "country": "스페인",
+      "region": "유럽",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqojJvknWiW1aa6VRVN"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "munich",
+      "name": "뮌헨",
+      "country": "독일",
+      "region": "유럽",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoi-IUI2iWpzKbvZLw"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "portugal",
+      "name": "포르투갈",
+      "country": "포르투갈",
+      "region": "유럽",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoVFtWmGiIxYM8J_Cv"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "saariselka",
+      "name": "사리셀카",
+      "country": "핀란드",
+      "region": "유럽",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoTh-R5GiHNpIiHrhr"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": "/aurora/",
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "iceland",
+      "name": "아이슬란드",
+      "country": "아이슬란드",
+      "region": "유럽",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqokZrPq2iYFWFtElgw"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "yellowknife",
+      "name": "옐로나이프",
+      "country": "캐나다",
+      "region": "북아메리카",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqoh3RuxmiVi8ldcJ2w",
+        "mid.$cAAAIX2lFgdqoo1PTfmicg6JcQFAn"
+      ],
+      "share_count": 2,
+      "unique_url_count": 2,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "nagoya",
+      "name": "나고야",
+      "country": "일본",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqopZO0JWidE5qYAktG"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "gunsan",
+      "name": "군산",
+      "country": "한국",
+      "region": "아시아",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqopdBc_WidIsTzSVIv"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    },
+    {
+      "slug": "uk",
+      "name": "영국",
+      "country": "영국",
+      "region": "유럽",
+      "linked_item_ids": [
+        "mid.$cAAAIX2lFgdqopcEmT2idHvcb9sQn"
+      ],
+      "share_count": 1,
+      "unique_url_count": 1,
+      "related_trip": null,
+      "enrichment": null,
+      "enrichment_status": "not_enriched"
+    }
+  ]
+}
